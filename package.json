@@ -1,0 +1,53 @@
+{
+	"name": "@ovehbe/n8n-nodes-ads-conversions",
+	"version": "0.1.9",
+	"description": "n8n community node for sending conversion events to Facebook (Meta) Conversions API and Google Ads Offline Conversions",
+	"license": "MIT",
+	"homepage": "https://github.com/ovehbe/n8n-nodes-ads-conversions",
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"facebook",
+		"meta",
+		"google-ads",
+		"conversions",
+		"capi",
+		"offline-conversions"
+	],
+	"author": {
+		"name": "ovehbe"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/ovehbe/n8n-nodes-ads-conversions.git"
+	},
+	"scripts": {
+		"build": "tsc && gulp build:icons",
+		"build:watch": "tsc --watch",
+		"dev": "tsc --watch",
+		"lint": "eslint nodes/ credentials/ --ext .ts",
+		"lint:fix": "eslint nodes/ credentials/ --ext .ts --fix",
+		"prepublishOnly": "npm run build"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"credentials": [
+			"dist/credentials/FacebookConversionsApi.credentials.js",
+			"dist/credentials/GoogleAdsOAuth2Api.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/AdsConversions/AdsConversions.node.js"
+		]
+	},
+	"devDependencies": {
+		"@types/node": "^18.19.130",
+		"gulp": "^5.0.1",
+		"typescript": "~5.7.0"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}

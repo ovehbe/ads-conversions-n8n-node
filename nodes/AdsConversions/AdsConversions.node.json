@@ -1,0 +1,24 @@
+{
+	"node": "n8n-nodes-ads-conversions.adsConversions",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Growth"],
+	"resources": {
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/ovehbe/n8n-nodes-ads-conversions"
+			}
+		]
+	},
+	"alias": [
+		"facebook",
+		"meta",
+		"capi",
+		"conversions api",
+		"google ads",
+		"offline conversions",
+		"purchase",
+		"lead",
+		"pixel"
+	]
+}
